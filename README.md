@@ -2,7 +2,7 @@
 
 **Interactive infrared small target detection — classical algorithms vs. a tiny CNN, running 100% in your browser.**
 
-> **Live demo:** https://alperenberkecetinkaya.github.io/irst-lab/ *(enable GitHub Pages → deploy from branch → `/docs`)*
+> **Live demo:** https://axelabc00.github.io/irst-lab/
 
 Detecting sub-10-pixel airborne objects (UAVs, missiles, aircraft) in cluttered infrared imagery — **IRSTD** — is a core problem in early-warning and counter-UAS systems. The academic literature is rich (top-hat filtering, local contrast measures, deep segmentation networks), but virtually all reference implementations live in MATLAB/Python scripts you have to download, configure and run.
 
@@ -28,7 +28,7 @@ Detecting sub-10-pixel airborne objects (UAVs, missiles, aircraft) in cluttered 
 ## Run locally
 
 ```bash
-git clone https://github.com/AlperenBerkeCetinkaya/irst-lab
+git clone https://github.com/AxelABC00/irst-lab
 cd irst-lab
 python -m http.server 8000 --directory docs
 # open http://localhost:8000
