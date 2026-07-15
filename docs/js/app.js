@@ -60,7 +60,7 @@ function drawMap(canvas, map, { gray = false } = {}) {
 function drawOverlays(canvas, comps) {
   const ctx = canvas.getContext("2d");
   if (ui.showGT.checked && state.synthetic) {
-    ctx.strokeStyle = "rgba(80,255,120,0.9)";
+    ctx.strokeStyle = "rgba(88,196,126,0.95)";
     ctx.lineWidth = 1.5;
     for (const t of state.targets) {
       ctx.beginPath();
@@ -69,7 +69,7 @@ function drawOverlays(canvas, comps) {
     }
   }
   if (ui.showDet.checked && comps) {
-    ctx.strokeStyle = "rgba(0,229,255,0.95)";
+    ctx.strokeStyle = "rgba(86,184,214,0.95)";
     ctx.lineWidth = 1.5;
     for (const c of comps) {
       const r = Math.max(5, Math.sqrt(c.size) + 3);
